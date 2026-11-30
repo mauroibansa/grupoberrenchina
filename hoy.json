@@ -1211,6 +1211,116 @@
           "Seasonal fruit or coffee"
         ]
       ]
+    },
+    "2026-11-30": {
+      "primeros": [
+        [
+          "Lentejas",
+          "Lentils"
+        ],
+        [
+          "Patatas aliñadas",
+          "Dressed potatoes"
+        ]
+      ],
+      "segundos": [
+        [
+          "Pinchitos de cerdo",
+          "Pork skewers"
+        ],
+        [
+          "Pescado del día",
+          "Fish of the day"
+        ]
+      ]
+    },
+    "2026-12-01": {
+      "primeros": [
+        [
+          "Crema de verduras",
+          "Cream of vegetable soup"
+        ],
+        [
+          "Ensalada de pasta",
+          "Pasta salad"
+        ]
+      ],
+      "segundos": [
+        [
+          "Hamburguesa mixta con patatas",
+          "Mixed meat burger with potatoes"
+        ],
+        [
+          "Pescado del día",
+          "Fish of the day"
+        ]
+      ]
+    },
+    "2026-12-02": {
+      "primeros": [
+        [
+          "Arroz a la marinera",
+          "Seafood rice"
+        ],
+        [
+          "Patatas alioli",
+          "Potatoes with aioli"
+        ]
+      ],
+      "segundos": [
+        [
+          "Carne en salsa",
+          "Meat in sauce"
+        ],
+        [
+          "Pescado del día",
+          "Fish of the day"
+        ]
+      ]
+    },
+    "2026-12-03": {
+      "primeros": [
+        [
+          "Alubias blancas",
+          "White beans"
+        ],
+        [
+          "Espaguetis a la carbonara",
+          "Spaghetti carbonara"
+        ]
+      ],
+      "segundos": [
+        [
+          "Hamburguesa de pollo",
+          "Chicken burger"
+        ],
+        [
+          "Pescado del día",
+          "Fish of the day"
+        ]
+      ]
+    },
+    "2026-12-04": {
+      "primeros": [
+        [
+          "Sopa de picadillo",
+          "Picadillo soup"
+        ],
+        [
+          "Ensalada mixta",
+          "Mixed salad"
+        ]
+      ],
+      "segundos": [
+        [
+          "Carne mechada con salsa",
+          "Carne mechada with sauce"
+        ],
+        [
+          "Pescado del día",
+          "Fish of the day"
+        ]
+      ]
     }
   },
   "mar-y-monte": {
@@ -1595,6 +1705,54 @@
         [
           "Paella de carne y setas",
           "Meat and mushroom paella"
+        ]
+      ]
+    },
+    "2026-11-30": {
+      "plato": [
+        [
+          "Potaje de garbanzos",
+          "Chickpea stew"
+        ]
+      ]
+    },
+    "2026-12-01": {
+      "plato": [
+        [
+          "Albóndigas a la pimienta",
+          "Meatballs in pepper sauce"
+        ]
+      ]
+    },
+    "2026-12-02": {
+      "plato": [
+        [
+          "Paella marinera",
+          "Seafood paella"
+        ]
+      ]
+    },
+    "2026-12-03": {
+      "plato": [
+        [
+          "Patatas a la riojana",
+          "Rioja-style potatoes"
+        ]
+      ]
+    },
+    "2026-12-04": {
+      "plato": [
+        [
+          "Carne con tomate",
+          "Meat with tomato"
+        ]
+      ]
+    },
+    "2026-12-05": {
+      "plato": [
+        [
+          "Paella de carne y setas varias",
+          "Meat and mixed mushroom paella"
         ]
       ]
     }
