@@ -1321,6 +1321,166 @@
           "Fish of the day"
         ]
       ]
+    },
+    "2026-12-14": {
+      "primeros": [
+        [
+          "Lentejas",
+          "Lentils"
+        ],
+        [
+          "Judías verdes salteadas",
+          "Sautéed green beans"
+        ]
+      ],
+      "segundos": [
+        [
+          "Hígado de pollo con salsa",
+          "Chicken liver with sauce"
+        ],
+        [
+          "Pescaito del día",
+          "Fish of the day"
+        ]
+      ],
+      "postre": [
+        [
+          "Postre casero",
+          "Homemade dessert"
+        ],
+        [
+          "Fruta de temporada o café",
+          "Seasonal fruit or coffee"
+        ]
+      ]
+    },
+    "2026-12-15": {
+      "primeros": [
+        [
+          "Patatas a la riojana",
+          "Rioja-style potatoes"
+        ],
+        [
+          "Patatas aliñadas",
+          "Dressed potatoes"
+        ]
+      ],
+      "segundos": [
+        [
+          "Pinchitos con patatas",
+          "Skewers with potatoes"
+        ],
+        [
+          "Pescaito del día",
+          "Fish of the day"
+        ]
+      ],
+      "postre": [
+        [
+          "Postre casero",
+          "Homemade dessert"
+        ],
+        [
+          "Fruta de temporada o café",
+          "Seasonal fruit or coffee"
+        ]
+      ]
+    },
+    "2026-12-16": {
+      "primeros": [
+        [
+          "Alubias blancas",
+          "White beans"
+        ],
+        [
+          "Ensalada mixta",
+          "Mixed salad"
+        ]
+      ],
+      "segundos": [
+        [
+          "Muslos de pollo al horno",
+          "Oven-roasted chicken thighs"
+        ],
+        [
+          "Pescaito del día",
+          "Fish of the day"
+        ]
+      ],
+      "postre": [
+        [
+          "Postre casero",
+          "Homemade dessert"
+        ],
+        [
+          "Fruta de temporada o café",
+          "Seasonal fruit or coffee"
+        ]
+      ]
+    },
+    "2026-12-17": {
+      "primeros": [
+        [
+          "Crema de verduras",
+          "Cream of vegetable soup"
+        ],
+        [
+          "Espaguetis a la carbonara",
+          "Spaghetti carbonara"
+        ]
+      ],
+      "segundos": [
+        [
+          "Lomo a la plancha con salsa",
+          "Grilled pork loin with sauce"
+        ],
+        [
+          "Pescaito del día",
+          "Fish of the day"
+        ]
+      ],
+      "postre": [
+        [
+          "Postre casero",
+          "Homemade dessert"
+        ],
+        [
+          "Fruta de temporada o café",
+          "Seasonal fruit or coffee"
+        ]
+      ]
+    },
+    "2026-12-18": {
+      "primeros": [
+        [
+          "Sopa de picadillo",
+          "Picadillo soup"
+        ],
+        [
+          "Patatas alioli",
+          "Potatoes with aioli"
+        ]
+      ],
+      "segundos": [
+        [
+          "Pollo al curry",
+          "Chicken curry"
+        ],
+        [
+          "Pescaito del día",
+          "Fish of the day"
+        ]
+      ],
+      "postre": [
+        [
+          "Postre casero",
+          "Homemade dessert"
+        ],
+        [
+          "Fruta de temporada o café",
+          "Seasonal fruit or coffee"
+        ]
+      ]
     }
   },
   "mar-y-monte": {
