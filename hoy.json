@@ -1803,6 +1803,54 @@
           "Meat and mixed mushroom paella"
         ]
       ]
+    },
+    "2026-12-14": {
+      "plato": [
+        [
+          "Garbanzos con espinacas",
+          "Chickpeas with spinach"
+        ]
+      ]
+    },
+    "2026-12-15": {
+      "plato": [
+        [
+          "Lentejas",
+          "Lentils"
+        ]
+      ]
+    },
+    "2026-12-16": {
+      "plato": [
+        [
+          "Fideos a la marinera",
+          "Seafood noodles"
+        ]
+      ]
+    },
+    "2026-12-17": {
+      "plato": [
+        [
+          "Albóndigas en salsa de almendras",
+          "Meatballs in almond sauce"
+        ]
+      ]
+    },
+    "2026-12-18": {
+      "plato": [
+        [
+          "Potaje de alubias",
+          "Bean stew"
+        ]
+      ]
+    },
+    "2026-12-19": {
+      "plato": [
+        [
+          "Paella de carne con setas",
+          "Meat and mushroom paella"
+        ]
+      ]
     }
   }
 }
