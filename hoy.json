@@ -1481,6 +1481,38 @@
           "Seasonal fruit or coffee"
         ]
       ]
+    },
+    "2026-12-21": {
+      "primeros": [
+        [
+          "Lentejas",
+          "Lentils"
+        ],
+        [
+          "Judías verdes salteadas",
+          "Sautéed green beans"
+        ]
+      ],
+      "segundos": [
+        [
+          "Lomo a la pimienta con patatas",
+          "Pork loin with pepper sauce and potatoes"
+        ],
+        [
+          "Pescaito del día",
+          "Fish of the day"
+        ]
+      ],
+      "postre": [
+        [
+          "Postre casero",
+          "Homemade dessert"
+        ],
+        [
+          "Fruta de temporada o café",
+          "Seasonal fruit or coffee"
+        ]
+      ]
     }
   },
   "mar-y-monte": {
