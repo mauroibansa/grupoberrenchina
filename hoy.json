@@ -1513,6 +1513,38 @@
           "Seasonal fruit or coffee"
         ]
       ]
+    },
+    "2026-12-22": {
+      "primeros": [
+        [
+          "Callos",
+          "Tripe stew"
+        ],
+        [
+          "Ensalada de arroz",
+          "Rice salad"
+        ]
+      ],
+      "segundos": [
+        [
+          "Pinchitos con patatas",
+          "Skewers with potatoes"
+        ],
+        [
+          "Pescaito del día",
+          "Fish of the day"
+        ]
+      ],
+      "postre": [
+        [
+          "Postre casero",
+          "Homemade dessert"
+        ],
+        [
+          "Fruta de temporada o café",
+          "Seasonal fruit or coffee"
+        ]
+      ]
     }
   },
   "mar-y-monte": {
