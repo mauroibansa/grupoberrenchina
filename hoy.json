@@ -1545,6 +1545,38 @@
           "Seasonal fruit or coffee"
         ]
       ]
+    },
+    "2026-12-23": {
+      "primeros": [
+        [
+          "Sopa de picadillo",
+          "Picadillo soup"
+        ],
+        [
+          "Patatas alioli",
+          "Potatoes with aioli"
+        ]
+      ],
+      "segundos": [
+        [
+          "Hamburguesa de pollo",
+          "Chicken burger"
+        ],
+        [
+          "Pescaito del día",
+          "Fish of the day"
+        ]
+      ],
+      "postre": [
+        [
+          "Postre casero",
+          "Homemade dessert"
+        ],
+        [
+          "Fruta de temporada o café",
+          "Seasonal fruit or coffee"
+        ]
+      ]
     }
   },
   "mar-y-monte": {
