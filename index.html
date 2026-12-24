@@ -281,6 +281,16 @@ textarea.inp{resize:vertical;min-height:70px}
 .mmt .w{display:none}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .mmt .b{display:none} :root:not([data-theme="light"]) .mmt .w{display:block} }
 :root[data-theme="dark"] .mmt .b{display:none} :root[data-theme="dark"] .mmt .w{display:block}
+
+/* Degustación especial de la fecha: crema, burdeos y dorado. */
+.today.tasting{--cream:#6e1a17;--gold:#a8782f;background:#fff8ed;border:1px solid #d6bd91}
+.today.tasting h2{font-size:clamp(23px,6.6vw,34px)}
+.today.tasting .grp{gap:7px}
+.today.tasting .grp b{font:700 16px/1.35 var(--f-ui);margin:2px 0 8px}
+.today.tasting .grp div{font-weight:500;text-transform:none;font-size:15px}
+.today.tasting .price strong{font:800 36px/1 var(--f-ui);color:#6e1a17}
+.today.tasting::after{content:"✧";position:absolute;right:13px;top:3px;color:#a8782f;font-size:22px;pointer-events:none}
+
 </style>
 </head>
 <body>
@@ -560,9 +570,9 @@ function renderCarta(key){
   // Hoy
   const td=$("today"); td.replaceChildren();
   // Días sin servicio (p. ej. sábado y domingo en Fuerte Santiago): no se muestra la tarjeta de hoy
-  const V=viewDay(L), rest=!!(L.today.days&&!L.today.days.includes(V.dow)); td.hidden=rest;
+  const V=viewDay(L), daily=(HOY[key]||{})[V.d], rest=!!(L.today.days&&!L.today.days.includes(V.dow)); td.hidden=rest; td.classList.toggle("tasting",!!(daily&&daily.degustacion));
   if(!rest){
-  const words=L.today.kind==="menu"?t.menu:t.plato;
+  const words=daily&&daily.titulo?daily.titulo[lang]:(L.today.kind==="menu"?t.menu:t.plato);
   if(L.eyebrow){const eb=el("div","eyebrow"); eb.append(el("b",null,L.eyebrow[0]+" "),document.createTextNode(L.eyebrow[1][lang])); td.append(eb);}
   const hd=el("div","thead"); const h=el("h2"); h.append(document.createTextNode(words[0]+" "), el("span",null,words[1]));
   const loc=lang==="es"?"es-ES":"en-GB", tz={timeZone:"Europe/Madrid"}, now=V.obj;
@@ -571,14 +581,15 @@ function renderCarta(key){
   hd.append(h,dt); td.append(hd);
   // Menú o plato de hoy: sale de hoy.json por fecha (hora de Madrid). Sin entrada para hoy, no se inventa nada.
   const H=(HOY[key]||{})[V.d], txt=v=>Array.isArray(v)?(lang==="en"&&v[1]?v[1]:v[0]):v;
-  const keys=Object.keys(L.today.labels);
+  const labels=H&&H.degustacion?{degustacion:{es:"Degustación de todos los platos",en:"Tasting of all dishes"}}:L.today.labels;
+  const keys=Object.keys(labels);
   // Plato del día (un solo plato): plato a la izquierda y precio a la derecha en la misma fila
   const inline=L.today.kind==="plato", off=!H&&L.today.days&&!L.today.days.includes(V.dow);
   let left=[];
   if(H&&H.cerrado){ td.append(el("div","grp",t.tclosed+" "+(words[0]+" "+words[1]).toLowerCase()+".")); }
   else if(H){ if(inline) keys.forEach(k=>[].concat(H[k]||[]).forEach(i=>left.push(txt(i))));
     else keys.forEach(k=>{const items=[].concat(H[k]||[]); if(!items.length) return; const d=el("div","grp");
-      if(keys.length>1) d.append(el("b",null,L.today.labels[k][lang])); items.forEach(i=>d.append(el("div",null,txt(i)))); td.append(d);}); }
+      if(keys.length>1||k==="degustacion") d.append(el("b",null,labels[k][lang])); items.forEach(i=>d.append(el("div",null,txt(i)))); td.append(d);}); }
   else if(off) td.append(el("div","grp",t.tweekdays));
   else if(inline){ if(L.today.generic) left.push(L.today.generic[lang]); left.push(t.tnone[L.today.kind]); }
   else { if(L.today.generic) td.append(el("div","grp",L.today.generic[lang])); td.append(el("div","grp",t.tnone[L.today.kind])); }
@@ -601,7 +612,7 @@ function renderCarta(key){
     td.append(det); }
   }
   // Menú especial (Navidad): tarjeta propia bajo la de hoy y pestaña en el menú de secciones
-  const X=L.special, xd=madridDate(), xon=X&&(!X.desde||xd>=X.desde)&&(!X.hasta||xd<=X.hasta), xm=$("navidad"); xm.replaceChildren(); xm.hidden=!xon;
+  const X=daily&&daily.degustacion?null:L.special, xd=madridDate(), xon=X&&(!X.desde||xd>=X.desde)&&(!X.hasta||xd<=X.hasta), xm=$("navidad"); xm.replaceChildren(); xm.hidden=!xon;
   if(xon){ const tx=v=>Array.isArray(v)?(lang==="en"&&v[1]?v[1]:v[0]):v[lang];
     [["--s:26px;left:20px;top:104px"],["--s:14px;left:40px;top:140px;--o:.55"],["--s:30px;right:18px;top:98px"],["--s:13px;right:40px;top:142px;--o:.55"]].forEach(([st])=>{const i=el("i","sp"); i.setAttribute("style",st); i.setAttribute("aria-hidden","true"); xm.append(i);});
     xm.append(el("div","kick",X.kick[lang])); const h=el("h2"); h.append(document.createTextNode(X.title[lang][0]+" "),el("span",null,X.title[lang][1])); xm.append(h, el("div","yr",X.year));
@@ -710,3 +721,4 @@ fetch("hoy.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{HOY=j||{
 </script>
 </body>
 </html>
+
