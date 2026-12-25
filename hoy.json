@@ -1581,15 +1581,15 @@
     "2026-12-24": {
       "titulo": {
         "es": [
-          "Menú especial",
-          "de Navidad"
+          "Especial",
+          "Navidad"
         ],
         "en": [
-          "Special menu",
-          "for Christmas"
+          "Christmas",
+          "special"
         ]
       },
-      "degustacion": [
+      "alacarta": [
         [
           "Gambas cocidas de Marbella",
           "Cooked prawns from Marbella"
@@ -1638,11 +1638,68 @@
           "Lagarto ibérico de bellota",
           "Acorn-fed Iberian pork lagarto"
         ]
-      ],
-      "precio": 12,
-      "incluye": [
-        "Degustación de todos los platos\nPor persona",
-        "Tasting of all dishes\nPer person"
+      ]
+    },
+    "2026-12-25": {
+      "titulo": {
+        "es": [
+          "Especial",
+          "Navidad"
+        ],
+        "en": [
+          "Christmas",
+          "special"
+        ]
+      },
+      "alacarta": [
+        [
+          "Gambas cocidas de Marbella",
+          "Cooked prawns from Marbella"
+        ],
+        [
+          "Ensaladilla de pulpo con patatas y mahonesa",
+          "Octopus salad with potatoes and mayonnaise"
+        ],
+        [
+          "Ensaladilla rusa con ventresca",
+          "Russian salad with tuna belly"
+        ],
+        [
+          "Tomates rosas con ventresca tarifeña",
+          "Pink tomatoes with tuna belly from Tarifa"
+        ],
+        [
+          "Carrillada en salsa del chef",
+          "Cheeks in the chef’s sauce"
+        ],
+        [
+          "Callos con garbanzos",
+          "Tripe stew with chickpeas"
+        ],
+        [
+          "Croquetas surtidas de jamón, cocido y carabinero",
+          "Assorted ham, stew and scarlet prawn croquettes"
+        ],
+        [
+          "Bocaditos de pescado de roca",
+          "Rockfish bites"
+        ],
+        [
+          "Boquerones de Sanlúcar",
+          "Anchovies from Sanlúcar"
+        ],
+        [
+          "Calamares de potera fritos",
+          "Fried line-caught squid"
+        ],
+        [
+          "Presa ibérica",
+          "Iberian pork presa"
+        ],
+        [
+          "Lagarto ibérico de bellota",
+          "Acorn-fed Iberian pork lagarto"
+        ]
       ]
     }
   },

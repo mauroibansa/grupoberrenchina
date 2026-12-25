@@ -640,7 +640,7 @@ function renderCarta(key){
   // Hoy
   const td=$("today"); td.replaceChildren();
   // Días sin servicio (p. ej. sábado y domingo en Fuerte Santiago): no se muestra la tarjeta de hoy
-  const V=viewDay(L), daily=(HOY[key]||{})[V.d], rest=!!(L.today.days&&!L.today.days.includes(V.dow)); td.hidden=rest; td.classList.toggle("tasting",!!(daily&&daily.degustacion));
+  const V=viewDay(L), daily=(HOY[key]||{})[V.d], rest=!!(L.today.days&&!L.today.days.includes(V.dow)); td.hidden=rest; td.classList.toggle("tasting",!!(daily&&(daily.degustacion||daily.alacarta)));
   if(!rest){
   const words=daily&&daily.titulo?daily.titulo[lang]:(L.today.kind==="menu"?t.menu:t.plato);
   if(L.eyebrow){const eb=el("div","eyebrow"); eb.append(el("b",null,L.eyebrow[0]+" "),document.createTextNode(L.eyebrow[1][lang])); td.append(eb);}
@@ -651,7 +651,7 @@ function renderCarta(key){
   hd.append(h,dt); td.append(hd);
   // Menú o plato de hoy: sale de hoy.json por fecha (hora de Madrid). Sin entrada para hoy, no se inventa nada.
   const H=(HOY[key]||{})[V.d], txt=v=>Array.isArray(v)?(lang==="en"&&v[1]?v[1]:v[0]):v;
-  const labels=H&&H.degustacion?{degustacion:{es:"Degustación de todos los platos",en:"Tasting of all dishes"}}:L.today.labels;
+  const labels=H&&H.alacarta?{alacarta:{es:"A la carta",en:"À la carte"}}:H&&H.degustacion?{degustacion:{es:"Degustación de todos los platos",en:"Tasting of all dishes"}}:L.today.labels;
   const keys=Object.keys(labels);
   // Plato del día (un solo plato): plato a la izquierda y precio a la derecha en la misma fila
   const inline=L.today.kind==="plato", off=!H&&L.today.days&&!L.today.days.includes(V.dow);
@@ -659,11 +659,11 @@ function renderCarta(key){
   if(H&&H.cerrado){ td.append(el("div","grp",t.tclosed+" "+(words[0]+" "+words[1]).toLowerCase()+".")); }
   else if(H){ if(inline) keys.forEach(k=>[].concat(H[k]||[]).forEach(i=>left.push(txt(i))));
     else keys.forEach(k=>{const items=[].concat(H[k]||[]); if(!items.length) return; const d=el("div","grp");
-      if(keys.length>1||k==="degustacion") d.append(el("b",null,labels[k][lang])); items.forEach(i=>d.append(el("div",null,txt(i)))); td.append(d);}); }
+      if(keys.length>1||k==="degustacion"||k==="alacarta") d.append(el("b",null,labels[k][lang])); items.forEach(i=>d.append(el("div",null,txt(i)))); td.append(d);}); }
   else if(off) td.append(el("div","grp",t.tweekdays));
   else if(inline){ if(L.today.generic) left.push(L.today.generic[lang]); left.push(t.tnone[L.today.kind]); }
   else { if(L.today.generic) td.append(el("div","grp",L.today.generic[lang])); td.append(el("div","grp",t.tnone[L.today.kind])); }
-  if(!(H&&H.cerrado)&&!off){ const pr=el("div","price"+(inline?" inline":"")); const inc=H&&H.incluye?txt(H.incluye):(L.today.incl?L.today.incl[lang]:"");
+  if(!(H&&(H.cerrado||H.alacarta))&&!off){ const pr=el("div","price"+(inline?" inline":"")); const inc=H&&H.incluye?txt(H.incluye):(L.today.incl?L.today.incl[lang]:"");
     const pv=H&&H.precio!=null?H.precio:L.today.price; pr.append(el("strong",null,Number.isInteger(pv)?pv+"€":money(pv)));
     if(inline){ const sp=el("span","pdish"); left.forEach(l=>sp.append(el("span","l",l))); if(inc) sp.append(el("span","l sub",inc)); pr.append(sp); }
     else if(inc){const sp=el("span","incl"); String(inc).split("\n").forEach(l=>sp.append(el("span","l",l))); pr.append(sp);}
@@ -677,12 +677,12 @@ function renderCarta(key){
       day.append(el("b",null,dd.toLocaleDateString(lang==="es"?"es-ES":"en-GB",{weekday:"long",day:"numeric"})));
       if(N.cerrado) day.append(el("div","ni",t.tclosed+" "+(words[0]+" "+words[1]).toLowerCase()));
       else keys.forEach(k=>{const items=[].concat(N[k]||[]); if(!items.length) return;
-        items.forEach(i=>day.append(el("div","ni",(keys.length>1?L.today.labels[k][lang]+": ":"")+txt(i))));});
+        items.forEach(i=>day.append(el("div","ni",(keys.length>1?((N.alacarta?{alacarta:{es:"A la carta",en:"À la carte"}}:L.today.labels)[k]||labels[k])[lang]+": ":"")+txt(i))));});
       det.append(day);});
     td.append(det); }
   }
   // Menú especial (Navidad): tarjeta propia bajo la de hoy y pestaña en el menú de secciones
-  const X=daily&&daily.degustacion?null:L.special, xd=madridDate(), xon=X&&(!X.desde||xd>=X.desde)&&(!X.hasta||xd<=X.hasta), xm=$("navidad"); xm.replaceChildren(); xm.hidden=!xon;
+  const X=daily&&(daily.degustacion||daily.alacarta)?null:L.special, xd=madridDate(), xon=X&&(!X.desde||xd>=X.desde)&&(!X.hasta||xd<=X.hasta), xm=$("navidad"); xm.replaceChildren(); xm.hidden=!xon;
   if(xon){ const tx=v=>Array.isArray(v)?(lang==="en"&&v[1]?v[1]:v[0]):v[lang];
     [["--s:26px;left:20px;top:104px"],["--s:14px;left:40px;top:140px;--o:.55"],["--s:30px;right:18px;top:98px"],["--s:13px;right:40px;top:142px;--o:.55"]].forEach(([st])=>{const i=el("i","sp"); i.setAttribute("style",st); i.setAttribute("aria-hidden","true"); xm.append(i);});
     xm.append(el("div","kick",X.kick[lang])); const h=el("h2"); h.append(document.createTextNode(X.title[lang][0]+" "),el("span",null,X.title[lang][1])); xm.append(h, el("div","yr",X.year));
