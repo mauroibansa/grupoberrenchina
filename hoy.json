@@ -2279,6 +2279,54 @@
           "Meat and mixed mushroom paella"
         ]
       ]
+    },
+    "2026-12-28": {
+      "plato": [
+        [
+          "Callos con garbanzos",
+          "Tripe stew with chickpeas"
+        ]
+      ]
+    },
+    "2026-12-29": {
+      "plato": [
+        [
+          "Arroz a la cubana",
+          "Cuban-style rice"
+        ]
+      ]
+    },
+    "2026-12-30": {
+      "plato": [
+        [
+          "Fideos a la marinera",
+          "Seafood noodles"
+        ]
+      ]
+    },
+    "2026-12-31": {
+      "plato": [
+        [
+          "Pisto con huevo y patatas",
+          "Pisto vegetable stew with egg and potatoes"
+        ]
+      ]
+    },
+    "2027-01-01": {
+      "plato": [
+        [
+          "Albóndigas con tomate",
+          "Meatballs in tomato sauce"
+        ]
+      ]
+    },
+    "2027-01-02": {
+      "plato": [
+        [
+          "Paella de carne y setas",
+          "Meat and mushroom paella"
+        ]
+      ]
     }
   }
 }
