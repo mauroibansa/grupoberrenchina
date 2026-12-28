@@ -1701,6 +1701,38 @@
           "Acorn-fed Iberian pork lagarto"
         ]
       ]
+    },
+    "2026-12-28": {
+      "primeros": [
+        [
+          "Callos",
+          "Tripe stew"
+        ],
+        [
+          "Ensalada de arroz",
+          "Rice salad"
+        ]
+      ],
+      "segundos": [
+        [
+          "Lomo a la plancha con salsa",
+          "Grilled pork loin with sauce"
+        ],
+        [
+          "Pescado del día",
+          "Fish of the day"
+        ]
+      ],
+      "postre": [
+        [
+          "Postre casero",
+          "Homemade dessert"
+        ],
+        [
+          "Fruta de temporada o café",
+          "Seasonal fruit or coffee"
+        ]
+      ]
     }
   },
   "mar-y-monte": {
