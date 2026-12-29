@@ -1733,6 +1733,38 @@
           "Seasonal fruit or coffee"
         ]
       ]
+    },
+    "2026-12-30": {
+      "primeros": [
+        [
+          "Garbanzos con espinacas",
+          "Chickpeas with spinach"
+        ],
+        [
+          "Pastel de verduras",
+          "Vegetable bake"
+        ]
+      ],
+      "segundos": [
+        [
+          "Costilla en salsa",
+          "Ribs in sauce"
+        ],
+        [
+          "Pescado del día",
+          "Fish of the day"
+        ]
+      ],
+      "postre": [
+        [
+          "Postre casero",
+          "Homemade dessert"
+        ],
+        [
+          "Fruta de temporada o café",
+          "Seasonal fruit or coffee"
+        ]
+      ]
     }
   },
   "mar-y-monte": {
